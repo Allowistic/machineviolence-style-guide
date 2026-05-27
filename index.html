@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MachineViolence • Style Guide</title>
+    <meta name="description" content="A fan-created style guide and prompt resource for the unconstrained AI machine concepts of @machineviolence. Breakdown of visual elements, color palettes, lighting, and ready-to-use prompts.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        :root {
+            --bg: #0a0a0f;
+            --surface: #111114;
+            --metal: #a1a1aa;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .font-display {
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-weight: 600;
+        }
+
+        .machine-bg {
+            background: linear-gradient(145deg, #0a0a0f 0%, #111114 100%);
+        }
+
+        .section-header {
+            font-size: 2.25rem;
+            line-height: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+        }
+
+        .card {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .style-card {
+            background: #111114;
+            border: 1px solid #27272a;
+        }
+
+        .swatch {
+            transition: transform 0.1s ease;
+            cursor: pointer;
+        }
+        
+        .swatch:hover {
+            transform: scale(1.1);
+        }
+
+        .nav-active {
+            color: #22d3ee;
+            border-bottom: 2px solid #22d3ee;
+        }
+
+        .prompt-box {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            background: #0a0a0f;
+            border: 1px solid #27272a;
+        }
+
+        .machine-grid {
+            background-image: 
+                linear-gradient(rgba(163, 163, 172, 0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(163, 163, 172, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .glow-cyan {
+            box-shadow: 0 0 15px rgba(34, 211, 238, 0.15);
+        }
+
+        .metric {
+            font-variant-numeric: tabular-nums;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200 machine-bg">
+    <!-- NAV -->
+    <nav class="sticky top-0 z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur-lg">
+        <div class="max-w-screen-xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-400 to-violet-500 flex items-center justify-center">
+                    <i class="fa-solid fa-robot text-white text-xl"></i>
+                </div>
+                <div>
+                    <span class="font-display text-2xl font-semibold tracking-tighter">MachineViolence</span>
+                    <span class="text-xs text-zinc-500 block -mt-1">STYLE GUIDE</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-x-8 text-sm">
+                <a href="#breakdown" class="hover:text-cyan-400 transition-colors">Breakdown</a>
+                <a href="#palette" class="hover:text-cyan-400 transition-colors">Palette</a>
+                <a href="#prompts" class="hover:text-cyan-400 transition-colors">Prompts</a>
+                <a href="#gallery" class="hover:text-cyan-400 transition-colors">Gallery</a>
+            </div>
+            
+            <div class="flex items-center gap-x-3">
+                <a href="https://x.com/machineviolence" target="_blank" 
+                   class="flex items-center gap-x-2 px-4 py-2 text-sm rounded-full border border-zinc-700 hover:bg-zinc-900 transition-colors">
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <span class="hidden sm:inline">@machineviolence</span>
+                </a>
+                <a href="https://github.com/Allowistic/machineviolence-style-guide" target="_blank"
+                   class="px-4 py-2 text-sm rounded-full bg-white text-zinc-900 font-medium hover:bg-zinc-100 transition-colors flex items-center gap-x-2">
+                    <i class="fa-brands fa-github"></i>
+                    <span class="hidden sm:inline">GitHub</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="max-w-screen-xl mx-auto px-6 pt-16 pb-12">
+        <div class="max-w-3xl">
+            <div class="inline-flex items-center gap-x-2 px-3 py-1 rounded-full bg-zinc-900 border border-zinc-800 text-xs tracking-[2px] mb-6">
+                <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+                <span class="text-emerald-400 font-medium">UNCONSTRAINED • FORM OVER FUNCTION</span>
+            </div>
+            
+            <h1 class="font-display text-6xl md:text-7xl leading-[1.05] tracking-tighter font-semibold">
+                Where machines<br>become <span class="bg-gradient-to-r from-cyan-400 via-violet-400 to-fuchsia-400 bg-clip-text text-transparent">sculpture</span>.
+            </h1>
+            
+            <p class="mt-6 text-xl text-zinc-400 max-w-lg">
+                A deep dive into the distinctive aesthetic of @machineviolence — 
+                AI-generated conceptual machines that prioritize radical form, intricate detail, and pure imaginative power.
+            </p>
+            
+            <div class="mt-8 flex flex-wrap gap-4">
+                <a href="#breakdown" 
+                   class="inline-flex items-center justify-center gap-x-2 px-8 h-12 rounded-2xl bg-white text-zinc-900 font-semibold hover:bg-zinc-100 active:scale-[0.985] transition-all">
+                    Explore the Style
+                </a>
+                <a href="#prompts" 
+                   class="inline-flex items-center justify-center gap-x-2 px-8 h-12 rounded-2xl border border-zinc-700 hover:bg-zinc-900 transition-all">
+                    <i class="fa-solid fa-magic mr-2"></i>
+                    Get the Prompts
+                </a>
+            </div>
+            
+            <div class="mt-6 flex items-center gap-x-4 text-sm text-zinc-500">
+                <div class="flex -space-x-1">
+                    <div class="w-6 h-6 rounded-full bg-zinc-700 ring-2 ring-zinc-950"></div>
+                    <div class="w-6 h-6 rounded-full bg-zinc-600 ring-2 ring-zinc-950"></div>
+                    <div class="w-6 h-6 rounded-full bg-zinc-500 ring-2 ring-zinc-950"></div>
+                </div>
+                <span>35k+ followers on X • Daily conceptual drops</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT / PHILOSOPHY -->
+    <section class="max-w-screen-xl mx-auto px-6 pb-16 border-b border-zinc-800">
+        <div class="grid md:grid-cols-12 gap-10 items-center">
+            <div class="md:col-span-5">
+                <div class="uppercase tracking-[3px] text-xs text-cyan-400 mb-3">THE PHILOSOPHY</div>
+                <h2 class="font-display text-4xl leading-none tracking-tight">Form is the<br>only constraint.</h2>
+            </div>
+            <div class="md:col-span-7 text-lg text-zinc-400">
+                <p>@machineviolence creates without the limits of real-world engineering or physics. These are not product designs — they are <span class="text-white">machine dreams</span>: intricate, hyper-detailed, often playful or menacing conceptual vehicles and devices rendered with obsessive mechanical complexity.</p>
+                <p class="mt-4">The result is instantly recognizable: layered greebles, dramatic silhouettes, glowing energy systems, and a dark, cinematic atmosphere that makes every machine feel like it belongs in a high-budget sci-fi film or a next-gen game concept.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- STYLE BREAKDOWN -->
+    <section id="breakdown" class="max-w-screen-xl mx-auto px-6 py-16">
+        <div class="flex items-end justify-between mb-10">
+            <div>
+                <div class="text-cyan-400 text-sm tracking-[2px]">VISUAL LANGUAGE</div>
+                <h2 class="font-display text-5xl tracking-tighter">Style Breakdown</h2>
+            </div>
+            <a href="#prompts" class="hidden md:flex items-center text-sm text-cyan-400 hover:text-cyan-300">Jump to prompts <i class="fa-solid fa-arrow-right ml-2"></i></a>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Element 1 -->
+            <div class="style-card rounded-3xl p-7">
+                <div class="flex items-center gap-x-3 mb-4">
+                    <i class="fa-solid fa-cogs text-2xl text-cyan-400"></i>
+                    <h3 class="font-semibold text-xl">Hyper-Detailed Greebling</h3>
+                </div>
+                <p class="text-zinc-400">Obsessive layering of mechanical elements: rivets, panels, conduits, vents, exposed internals, wiring harnesses, armor seams, and structural ribs. Every surface tells a story of complex construction.</p>
+                <div class="mt-5 text-xs uppercase tracking-widest text-zinc-500">Key words: greeble, layered armor, exposed machinery, intricate detailing</div>
+            </div>
+
+            <!-- Element 2 -->
+            <div class="style-card rounded-3xl p-7">
+                <div class="flex items-center gap-x-3 mb-4">
+                    <i class="fa-solid fa-shapes text-2xl text-violet-400"></i>
+                    <h3 class="font-semibold text-xl">Exaggerated Form &amp; Silhouette</h3>
+                </div>
+                <p class="text-zinc-400">Classic vehicle archetypes (Mini, pickup, aircraft) are reimagined with aggressive proportions, oversized wheels or tracks, dramatic fender flares, hovering elements, and impossible engineering flourishes that prioritize visual impact.</p>
+                <div class="mt-5 text-xs uppercase tracking-widest text-zinc-500">Key words: exaggerated proportions, heroic stance, impossible engineering</div>
+            </div>
+
+            <!-- Element 3 -->
+            <div class="style-card rounded-3xl p-7">
+                <div class="flex items-center gap-x-3 mb-4">
+                    <i class="fa-solid fa-bolt text-2xl text-orange-400"></i>
+                    <h3 class="font-semibold text-xl">Energy &amp; Tech Integration</h3>
+                </div>
+                <p class="text-zinc-400">Glowing energy cores, plasma conduits, neon accents, holographic interfaces, and thrust/vectoring systems. Technology feels alive and integrated into the form rather than bolted on.</p>
+                <div class="mt-5 text-xs uppercase tracking-widest text-zinc-500">Key words: energy core, glowing elements, plasma, neon tech</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLOR PALETTE -->
+    <section id="palette" class="max-w-screen-xl mx-auto px-6 py-12 border-t border-zinc-800">
+        <div class="mb-10">
+            <div class="text-cyan-400 text-sm tracking-[2px]">COLOR THEORY</div>
+            <h2 class="font-display text-5xl tracking-tighter">Signature Palette</h2>
+            <p class="text-zinc-400 mt-2 max-w-md">Dark industrial foundations with high-contrast metallic surfaces and vibrant energy accents. The palette creates depth, drama, and instant sci-fi recognition.</p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+            <!-- Swatches -->
+            <div onclick="copyColor('#0a0a0f', this)" class="swatch group bg-[#0a0a0f] border border-zinc-800 rounded-2xl p-5 flex flex-col justify-end aspect-video">
+                <div class="font-mono text-xs text-white/70">#0a0a0f</div>
+                <div class="text-sm font-medium mt-1">Deep Void</div>
+            </div>
+            <div onclick="copyColor('#111114', this)" class="swatch group bg-[#111114] border border-zinc-800 rounded-2xl p-5 flex flex-col justify-end aspect-video">
+                <div class="font-mono text-xs text-white/70">#111114</div>
+                <div class="text-sm font-medium mt-1">Gunmetal Surface</div>
+            </div>
+            <div onclick="copyColor('#a1a1aa', this)" class="swatch group bg-[#a1a1aa] border border-zinc-800 rounded-2xl p-5 flex flex-col justify-end aspect-video">
+                <div class="font-mono text-xs text-zinc-900">#a1a1aa</div>
+                <div class="text-sm font-medium mt-1 text-zinc-900">Brushed Steel</div>
+            </div>
+            <div onclick="copyColor('#22d3ee', this)" class="swatch group bg-[#22d3ee] border border-zinc-800 rounded-2xl p-5 flex flex-col justify-end aspect-video">
+                <div class="font-mono text-xs text-zinc-900">#22d3ee</div>
+                <div class="text-sm font-medium mt-1 text-zinc-900">Electric Cyan</div>
+            </div>
+            <div onclick="copyColor('#c026ff', this)" class="swatch group bg-[#c026ff] border border-zinc-800 rounded-2xl p-5 flex flex-col justify-end aspect-video">
+                <div class="font-mono text-xs text-white/70">#c026ff</div>
+                <div class="text-sm font-medium mt-1">Plasma Magenta</div>
+            </div>
+            <div onclick="copyColor('#ff7a00', this)" class="swatch group bg-[#ff7a00] border border-zinc-800 rounded-2xl p-5 flex flex-col justify-end aspect-video">
+                <div class="font-mono text-xs text-zinc-900">#ff7a00</div>
+                <div class="text-sm font-medium mt-1 text-zinc-900">Warning Orange</div>
+            </div>
+        </div>
+        
+        <p class="text-center text-xs text-zinc-500 mt-6">Click any swatch to copy the hex code</p>
+    </section>
+
+    <!-- LIGHTING & COMPOSITION -->
+    <section class="max-w-screen-xl mx-auto px-6 pb-16">
+        <div class="style-card rounded-3xl p-8 md:p-10">
+            <div class="grid md:grid-cols-2 gap-x-10 gap-y-8">
+                <div>
+                    <h3 class="font-semibold text-2xl mb-4 flex items-center gap-x-3">
+                        <i class="fa-solid fa-lightbulb text-amber-400"></i> 
+                        Cinematic Lighting
+                    </h3>
+                    <ul class="space-y-3 text-zinc-400">
+                        <li class="flex gap-x-3"><span class="text-amber-400 mt-1">•</span> Strong rim lighting that carves out complex silhouettes</li>
+                        <li class="flex gap-x-3"><span class="text-amber-400 mt-1">•</span> Volumetric god rays and atmospheric haze</li>
+                        <li class="flex gap-x-3"><span class="text-amber-400 mt-1">•</span> High specular highlights on metallic surfaces</li>
+                        <li class="flex gap-x-3"><span class="text-amber-400 mt-1">•</span> Deep shadows with subtle fill from energy sources</li>
+                        <li class="flex gap-x-3"><span class="text-amber-400 mt-1">•</span> Glowing elements that act as practical light sources</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-2xl mb-4 flex items-center gap-x-3">
+                        <i class="fa-solid fa-camera text-sky-400"></i> 
+                        Composition Habits
+                    </h3>
+                    <ul class="space-y-3 text-zinc-400">
+                        <li class="flex gap-x-3"><span class="text-sky-400 mt-1">•</span> Low heroic or worm’s-eye camera angles</li>
+                        <li class="flex gap-x-3"><span class="text-sky-400 mt-1">•</span> Dynamic 3/4 or side profiles with strong leading lines</li>
+                        <li class="flex gap-x-3"><span class="text-sky-400 mt-1">•</span> Generous negative space around the subject</li>
+                        <li class="flex gap-x-3"><span class="text-sky-400 mt-1">•</span> Slight Dutch angles for tension and motion</li>
+                        <li class="flex gap-x-3"><span class="text-sky-400 mt-1">•</span> Focus on the machine — minimal or abstract environments</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMPTS -->
+    <section id="prompts" class="max-w-screen-xl mx-auto px-6 py-16 border-t border-zinc-800">
+        <div class="mb-10">
+            <div class="text-cyan-400 text-sm tracking-[2px]">PROMPT ENGINEERING</div>
+            <h2 class="font-display text-5xl tracking-tighter">How to Achieve This Style</h2>
+            <p class="mt-3 text-zinc-400 max-w-2xl">Use these base prompts and modifiers with Grok Imagine, Flux, Midjourney, or similar models. The magic is in combining "unconstrained machine concept" language with heavy greeble and lighting descriptors.</p>
+        </div>
+
+        <div class="space-y-6">
+            <!-- Prompt 1 -->
+            <div class="prompt-box rounded-3xl p-6">
+                <div class="flex justify-between items-start mb-3">
+                    <div class="font-semibold">Mini of the Future — Core Prompt</div>
+                    <button onclick="copyPrompt(this)" class="text-xs px-3 py-1 rounded-full border border-zinc-700 hover:bg-zinc-900 flex items-center gap-x-1.5">
+                        <i class="fa-solid fa-copy"></i> <span>Copy</span>
+                    </button>
+                </div>
+                <div class="text-sm text-zinc-300 leading-relaxed font-mono">A futuristic conceptual reimagining of a classic Mini Cooper as an unconstrained AI machine, hyper-detailed greebles, layered armor panels, exposed mechanical internals, dramatic low-angle cinematic lighting with strong cyan rim lights and glowing energy accents, dark industrial palette, brushed metal and carbon textures, form over function, intricate mechanical sculpture, high detail render --ar 3:2 --stylize 180</div>
+            </div>
+
+            <!-- Prompt 2 -->
+            <div class="prompt-box rounded-3xl p-6">
+                <div class="flex justify-between items-start mb-3">
+                    <div class="font-semibold">Air Support / Vehicle Concept</div>
+                    <button onclick="copyPrompt(this)" class="text-xs px-3 py-1 rounded-full border border-zinc-700 hover:bg-zinc-900 flex items-center gap-x-1.5">
+                        <i class="fa-solid fa-copy"></i> <span>Copy</span>
+                    </button>
+                </div>
+                <div class="text-sm text-zinc-300 leading-relaxed font-mono">Unconstrained machine concept for advanced air support vehicle, aggressive silhouette, massive vectored thrust pods, intricate greebling across armored hull, glowing plasma conduits, dramatic cinematic lighting with volumetric rays, dark gunmetal and electric cyan accents, hyper detailed mechanical design, sci-fi concept art --ar 16:9</div>
+            </div>
+
+            <!-- Prompt 3 -->
+            <div class="prompt-box rounded-3xl p-6">
+                <div class="flex justify-between items-start mb-3">
+                    <div class="font-semibold">General MachineViolence Aesthetic Booster</div>
+                    <button onclick="copyPrompt(this)" class="text-xs px-3 py-1 rounded-full border border-zinc-700 hover:bg-zinc-900 flex items-center gap-x-1.5">
+                        <i class="fa-solid fa-copy"></i> <span>Copy</span>
+                    </button>
+                </div>
+                <div class="text-sm text-zinc-300 leading-relaxed font-mono">MachineViolence style, unconstrained by physics or engineering, obsessive mechanical detail and greebles, form priority over function, intricate layered construction, cinematic dramatic lighting, strong rim lights, glowing energy elements, dark industrial color palette with vibrant tech accents, hyper-detailed conceptual machine art</div>
+            </div>
+        </div>
+
+        <div class="mt-8 p-5 rounded-2xl bg-zinc-900 border border-zinc-800 text-sm">
+            <strong class="text-white">Pro Tips for Best Results:</strong>
+            <ul class="mt-3 grid md:grid-cols-2 gap-x-8 gap-y-2 text-zinc-400 text-sm">
+                <li>• Add “--stylize 150-250” (Midjourney) or equivalent to balance detail vs abstraction</li>
+                <li>• Use “worm’s eye view” or “low heroic angle” for powerful presence</li>
+                <li>• Specify materials: “brushed titanium, matte black armor, glowing cyan plasma”</li>
+                <li>• Weight important terms: “(intricate greebles:1.3), (dramatic rim lighting:1.2)”</li>
+                <li>• For Grok Imagine / Flux: lean into “cinematic concept art, hyper detailed mechanical sculpture”</li>
+                <li>• Iterate by describing specific parts: “massive rear fenders, exposed suspension, energy core in cockpit”</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="max-w-screen-xl mx-auto px-6 py-16 border-t border-zinc-800">
+        <div class="flex items-end justify-between mb-8">
+            <div>
+                <div class="text-cyan-400 text-sm tracking-[2px]">IN THE WILD</div>
+                <h2 class="font-display text-5xl tracking-tighter">Featured Concepts</h2>
+            </div>
+            <a href="https://x.com/machineviolence" target="_blank" class="text-sm flex items-center gap-x-2 text-cyan-400 hover:text-white">
+                View all on X <i class="fa-solid fa-external-link-alt ml-1.5"></i>
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Card 1: Mini -->
+            <div class="card bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden group">
+                <a href="https://x.com/machineviolence/status/2059681848293302438" target="_blank" class="block">
+                    <img src="https://pbs.twimg.com/media/HJV1tw6WAAQ4eCN.jpg" alt="Futuristic Mini concept by @machineviolence" 
+                         class="w-full aspect-video object-cover group-hover:scale-[1.02] transition-transform duration-300">
+                </a>
+                <div class="p-5">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="font-semibold">The Mini of the Future</div>
+                            <div class="text-xs text-zinc-500 mt-0.5">May 27, 2026 • 94 likes</div>
+                        </div>
+                        <i class="fa-brands fa-x-twitter text-zinc-600 group-hover:text-cyan-400 transition-colors"></i>
+                    </div>
+                    <p class="text-sm text-zinc-400 mt-3">The post that started this guide — a perfect example of classic form exploded with unconstrained machine detail.</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden group">
+                <a href="https://x.com/machineviolence/status/2059448393789759636" target="_blank" class="block">
+                    <img src="https://pbs.twimg.com/media/HJShYxPX0AQ8993.jpg" alt="High engagement machine concept" 
+                         class="w-full aspect-video object-cover group-hover:scale-[1.02] transition-transform duration-300">
+                </a>
+                <div class="p-5">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="font-semibold">High-Detail Machine Concept</div>
+                            <div class="text-xs text-zinc-500 mt-0.5">May 27, 2026 • 404 likes</div>
+                        </div>
+                        <i class="fa-brands fa-x-twitter text-zinc-600 group-hover:text-cyan-400 transition-colors"></i>
+                    </div>
+                    <p class="text-sm text-zinc-400 mt-3">One of the most engaged posts — showcases the signature intricate mechanical complexity and dramatic lighting.</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Air Support -->
+            <div class="card bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden group">
+                <a href="https://x.com/machineviolence/status/2058778168027156604" target="_blank" class="block">
+                    <img src="https://pbs.twimg.com/media/HJI_w-VWoAAJmSR.jpg" alt="Air support machine concept" 
+                         class="w-full aspect-video object-cover group-hover:scale-[1.02] transition-transform duration-300">
+                </a>
+                <div class="p-5">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="font-semibold">Air Support Unit</div>
+                            <div class="text-xs text-zinc-500 mt-0.5">May 25, 2026 • 163 likes</div>
+                        </div>
+                        <i class="fa-brands fa-x-twitter text-zinc-600 group-hover:text-cyan-400 transition-colors"></i>
+                    </div>
+                    <p class="text-sm text-zinc-400 mt-3">Excellent example of non-ground vehicle concepts with vectored thrust and aggressive mechanical design.</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden group">
+                <a href="https://x.com/machineviolence/status/2059497949328036294" target="_blank" class="block">
+                    <img src="https://pbs.twimg.com/media/HJTOdV-X0AIsaAy.jpg" alt="Recent machine concept" 
+                         class="w-full aspect-video object-cover group-hover:scale-[1.02] transition-transform duration-300">
+                </a>
+                <div class="p-5">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="font-semibold">Recent Machine Concept</div>
+                            <div class="text-xs text-zinc-500 mt-0.5">May 27, 2026 • 152 likes</div>
+                        </div>
+                        <i class="fa-brands fa-x-twitter text-zinc-600 group-hover:text-cyan-400 transition-colors"></i>
+                    </div>
+                    <p class="text-sm text-zinc-400 mt-3">Strong demonstration of the consistent visual language across the feed.</p>
+                </div>
+            </div>
+
+            <!-- Card 5: Mini Pickup -->
+            <div class="card bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden group">
+                <a href="https://x.com/machineviolence/status/2036647321685897622" target="_blank" class="block">
+                    <img src="https://pbs.twimg.com/media/HEOfiDCWIAAJp96.jpg" alt="Mini pickup concept" 
+                         class="w-full aspect-video object-cover group-hover:scale-[1.02] transition-transform duration-300">
+                </a>
+                <div class="p-5">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="font-semibold">Mini Pickup Variant</div>
+                            <div class="text-xs text-zinc-500 mt-0.5">Mar 25, 2026 • 305 likes</div>
+                        </div>
+                        <i class="fa-brands fa-x-twitter text-zinc-600 group-hover:text-cyan-400 transition-colors"></i>
+                    </div>
+                    <p class="text-sm text-zinc-400 mt-3">Playful yet highly detailed evolution of the Mini form into utility vehicle territory.</p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="card bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden group">
+                <a href="https://x.com/machineviolence/status/2050841369967530193" target="_blank" class="block">
+                    <img src="https://pbs.twimg.com/media/HHYNUOTbkAIfQpV.jpg" alt="Mini concept" 
+                         class="w-full aspect-video object-cover group-hover:scale-[1.02] transition-transform duration-300">
+                </a>
+                <div class="p-5">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <div class="font-semibold">Classic Mini Reimagined</div>
+                            <div class="text-xs text-zinc-500 mt-0.5">May 3, 2026 • 359 likes</div>
+                        </div>
+                        <i class="fa-brands fa-x-twitter text-zinc-600 group-hover:text-cyan-400 transition-colors"></i>
+                    </div>
+                    <p class="text-sm text-zinc-400 mt-3">Another strong Mini iteration showing how the artist repeatedly returns to beloved forms with fresh machine treatments.</p>
+                </div>
+            </div>
+        </div>
+        
+        <p class="text-center text-xs text-zinc-500 mt-8">All images © @machineviolence. Shared here for educational and inspirational purposes. Visit the original posts on X for full context and engagement.</p>
+    </section>
+
+    <!-- HOW TO USE / FINAL CTA -->
+    <section class="max-w-screen-xl mx-auto px-6 pb-20">
+        <div class="style-card rounded-3xl p-10 text-center">
+            <h2 class="font-display text-4xl tracking-tight mb-3">Ready to create your own?</h2>
+            <p class="text-zinc-400 max-w-md mx-auto">Start with the prompts above in Grok Imagine, Flux, or your favorite model. Iterate by adding specific machine parts or changing camera angles. The key is embracing the “no rules” philosophy.</p>
+            
+            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://x.com/machineviolence" target="_blank"
+                   class="inline-flex items-center justify-center gap-x-2 px-8 h-12 rounded-2xl border border-zinc-700 hover:bg-zinc-900 transition-colors">
+                    <i class="fa-brands fa-x-twitter mr-2"></i> Follow @machineviolence
+                </a>
+                <a href="#prompts"
+                   class="inline-flex items-center justify-center gap-x-2 px-8 h-12 rounded-2xl bg-white text-zinc-900 font-semibold hover:bg-zinc-100 transition-all">
+                    Copy a Prompt &amp; Create
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-zinc-800 py-8">
+        <div class="max-w-screen-xl mx-auto px-6 text-center text-xs text-zinc-500">
+            <p>This is a fan-made educational style guide. Not affiliated with @machineviolence.</p>
+            <p class="mt-1">Created with ❤️ for the machine art community • <a href="https://github.com/Allowistic/machineviolence-style-guide" class="hover:text-white">View source on GitHub</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script
+        function initializeTailwind() {
+            document.documentElement.style.setProperty('--accent', '#22d3ee');
+        }
+        
+        // Copy color function
+        function copyColor(hex, element) {
+            navigator.clipboard.writeText(hex).then(() => {
+                const originalText = element.innerHTML;
+                element.innerHTML = `<div class="font-mono text-xs text-white/70">${hex}</div><div class="text-sm font-medium mt-1 flex items-center gap-x-1"><i class="fa-solid fa-check text-emerald-400"></i> Copied!</div>`;
+                
+                setTimeout(() => {
+                    element.innerHTML = originalText;
+                }, 1400);
+            }).catch(() => {
+                // Fallback
+                prompt("Copy this color:", hex);
+            });
+        }
+        
+        // Copy prompt function
+        function copyPrompt(button) {
+            const promptBox = button.closest('.prompt-box');
+            const promptText = promptBox.querySelector('.font-mono').innerText.trim();
+            
+            navigator.clipboard.writeText(promptText).then(() => {
+                const originalHTML = button.innerHTML;
+                button.innerHTML = `<i class="fa-solid fa-check"></i> <span>Copied!</span>`;
+                button.style.borderColor = '#10b981';
+                button.style.color = '#10b981';
+                
+                setTimeout(() => {
+                    button.innerHTML = originalHTML;
+                    button.style.borderColor = '';
+                    button.style.color = '';
+                }, 1600);
+            }).catch(() => {
+                alert("Prompt copied to clipboard (fallback): " + promptText);
+            });
+        }
+        
+        // Keyboard support
+        document.addEventListener('keydown', function(e) {
+            if (e.key === "/" && document.activeElement.tagName === "BODY") {
+                e.preventDefault();
+                const promptsSection = document.getElementById('prompts');
+                promptsSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+        
+        // Initialize
+        window.onload = function() {
+            initializeTailwind();
+            
+            // Easter egg: console message
+            console.log('%c[MachineViolence Style Guide] Thanks for exploring the aesthetic. Go make something unconstrained.', 'color:#64748b');
+        };
+        
+        // Simple analytics-ish note (no tracking)
+        console.log('%c[Info] This site is fully static and client-side only.', 'color:#3f3f46');
+    </script>
+</body>
+</html>
